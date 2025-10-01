@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS Variables for SurveyJS themes */
+:root {
+  --survey-primary-color: #007bff;
+  --survey-secondary-color: #6c757d;
+  --survey-background-color: #ffffff;
+  --survey-text-color: #212529;
+  --survey-border-radius: 8px;
+  --survey-font-family: 'Inter', sans-serif;
+}
+
+/* Base styles */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
